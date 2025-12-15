@@ -45,7 +45,10 @@ const ParallaxBackground: React.FC<ParallaxBackgroundProps> = ({ imageSequence }
     const hRatio = canvasWidth / img.width;
     const vRatio = canvasHeight / img.height;
     const ratio = Math.max(hRatio, vRatio);
-    const centerShift_x = (canvasWidth - img.width * ratio) / 2;
+    
+    // Shift the image to the right. Adjust the multiplier (0.15) to move it more or less.
+    const xOffset = canvasWidth * 0.15;
+    const centerShift_x = (canvasWidth - img.width * ratio) / 2 + xOffset;
     const centerShift_y = (canvasHeight - img.height * ratio) / 2;
     
     context.clearRect(0, 0, canvasWidth, canvasHeight);
