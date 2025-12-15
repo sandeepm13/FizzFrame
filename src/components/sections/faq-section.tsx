@@ -43,7 +43,7 @@ const FaqSection: React.FC = () => {
           <Accordion type="single" collapsible className="w-full">
             {faqItems.map((item, index) => (
               <AccordionItem key={index} value={`item-${index + 1}`}>
-                <AccordionTrigger className="text-lg text-left">{item.question}</AccordionTrigger>
+                <AccordionTrigger className="text-lg text-left hover:text-primary transition-colors duration-300">{item.question}</AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
                   {item.answer}
                 </AccordionContent>

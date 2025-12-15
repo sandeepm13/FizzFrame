@@ -20,8 +20,8 @@ const NutritionSection: React.FC = () => {
             </h2>
             <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">Full transparency, because you deserve to know exactly what's inside.</p>
         </div>
-        <div className="max-w-md mx-auto">
-          <Card className="border-2 border-foreground p-2">
+        <div className="max-w-md mx-auto group">
+          <Card className="border-2 border-foreground p-2 transition-all duration-500 ease-in-out group-hover:shadow-2xl group-hover:scale-[1.02] group-hover:border-primary">
             <CardHeader className="p-4">
               <CardTitle className="text-4xl font-black tracking-tighter font-headline">Nutrition Facts</CardTitle>
               <p className="text-muted-foreground">1 serving per container</p>

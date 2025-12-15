@@ -15,11 +15,11 @@ const CtaSection: React.FC = () => {
             Join the soda revolution and discover your new favorite flavor. It's time to feel good about what you drink.
           </p>
           <div className="mt-8 flex justify-center gap-4">
-            <Button size="lg" variant="outline" className="rounded-full">
+            <Button size="lg" variant="outline" className="rounded-full transition-all duration-300 hover:bg-foreground hover:text-background hover:scale-105">
               Find in Stores
             </Button>
-            <Button size="lg" className="rounded-full bg-primary text-primary-foreground">
-              Shop Online <ArrowRight className="ml-2" />
+            <Button size="lg" className="rounded-full bg-primary text-primary-foreground transition-all duration-300 hover:scale-105 hover:brightness-110">
+              Shop Online <ArrowRight className="ml-2 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
           </div>
         </div>

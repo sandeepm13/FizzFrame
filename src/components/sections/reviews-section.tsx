@@ -40,7 +40,7 @@ const ReviewsSection: React.FC = () => {
         </div>
         <div className="grid md:grid-cols-3 gap-8">
           {reviews.map((review, index) => (
-            <Card key={index} className="bg-zinc-900/50 border-border/50">
+            <Card key={index} className="bg-zinc-900/50 border-border/50 transition-all duration-300 ease-in-out hover:bg-zinc-900 hover:scale-105 hover:border-primary">
               <CardContent className="p-6">
                 <div className="flex flex-col h-full">
                   <StarRating rating={review.rating} />

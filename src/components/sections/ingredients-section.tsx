@@ -19,14 +19,14 @@ const IngredientsSection: React.FC = () => {
   return (
     <AnimatedSection id="ingredients" className="py-24 bg-black">
       <div className="container mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
-        <div className="flex justify-center">
+        <div className="flex justify-center group">
           {image && (
             <Image
               src={image.imageUrl}
               alt={image.description}
               width={500}
               height={500}
-              className="object-contain"
+              className="object-contain transition-transform duration-500 ease-in-out group-hover:scale-105"
               data-ai-hint={image.imageHint}
             />
           )}
@@ -42,9 +42,9 @@ const IngredientsSection: React.FC = () => {
           </div>
           <div className="grid grid-cols-2 gap-6">
             {benefits.map((benefit, index) => (
-              <div key={index} className="flex items-center gap-3">
-                <CheckCircle className="h-6 w-6 text-primary flex-shrink-0" />
-                <span className="font-medium text-foreground/90">{benefit}</span>
+              <div key={index} className="flex items-center gap-3 group">
+                <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 transition-transform duration-300 group-hover:scale-125" />
+                <span className="font-medium text-foreground/90 transition-colors duration-300 group-hover:text-foreground">{benefit}</span>
               </div>
             ))}
           </div>

@@ -21,14 +21,14 @@ const AboutSection: React.FC = () => {
             We've stripped out the artificial ingredients and mountains of sugar, replacing them with plant-powered goodness, prebiotics for gut health, and just a touch of natural sweetness. The result is a functional soda that's bursting with flavor and benefits. It's the perfect blend of past and present, crafted for a healthier, happier you.
           </p>
         </AnimatedSection>
-        <div>
+        <div className="overflow-hidden rounded-lg">
           {image && (
              <Image
               src={image.imageUrl}
               alt={image.description}
               width={600}
               height={600}
-              className="rounded-lg object-cover aspect-square shadow-2xl"
+              className="rounded-lg object-cover aspect-square shadow-2xl transition-transform duration-500 ease-in-out hover:scale-110"
               data-ai-hint={image.imageHint}
             />
           )}

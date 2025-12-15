@@ -25,18 +25,18 @@ const AnimatedSection: React.FC<AnimatedSectionProps> = ({ children, className, 
       {
         root: null,
         rootMargin: '0px',
-        threshold: 0.2, // Trigger a bit earlier/later
+        threshold: 0.2,
       }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
+    const currentRef = sectionRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (sectionRef.current) {
-        // eslint-disable-next-line react-hooks/exhaustive-deps
-        observer.unobserve(sectionRef.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, []);
@@ -46,7 +46,7 @@ const AnimatedSection: React.FC<AnimatedSectionProps> = ({ children, className, 
       id={id}
       ref={sectionRef}
       className={cn(
-        'transition-opacity duration-700 ease-out',
+        'transition-opacity duration-1000 ease-in-out',
         isVisible ? 'opacity-100' : 'opacity-0',
         className
       )}
@@ -54,10 +54,10 @@ const AnimatedSection: React.FC<AnimatedSectionProps> = ({ children, className, 
       {Children.map(children, (child, index) => (
         <div
           className={cn(
-            'transition-all duration-700 ease-out',
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'
+            'transition-all duration-1000 ease-in-out',
+            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           )}
-          style={{ transitionDelay: stagger ? `${index * 100}ms` : '0ms' }}
+          style={{ transitionDelay: stagger ? `${index * 150}ms` : '0ms' }}
         >
           {child}
         </div>

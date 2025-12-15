@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
           </div>
           <div className="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4">
             {footerLinks.map((link) => (
-              <Link key={link.name} href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <Link key={link.name} href={link.href} className="text-sm text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-105">
                 {link.name}
               </Link>
             ))}
@@ -43,7 +43,7 @@ const Footer: React.FC = () => {
                 key={social.name}
                 href={social.href}
                 aria-label={social.name}
-                className="text-muted-foreground hover:text-primary transition-colors"
+                className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-125"
               >
                 {social.icon}
               </a>

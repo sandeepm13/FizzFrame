@@ -40,11 +40,11 @@ const Header: React.FC = () => {
 
   return (
     <header className={cn(
-      "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+      "fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out",
       scrolled ? "bg-black/80 backdrop-blur-sm shadow-md" : "bg-transparent"
     )}>
       <div className="container mx-auto px-4 flex justify-between items-center h-16">
-        <Link href="/" aria-label="FizzFrame Home">
+        <Link href="/" aria-label="FizzFrame Home" className="transition-transform duration-300 hover:scale-105">
           <Logo />
         </Link>
         <nav className="hidden md:flex items-center gap-6">
@@ -53,8 +53,8 @@ const Header: React.FC = () => {
               key={link.id}
               href={`#${link.id}`}
               className={cn(
-                "text-sm font-medium uppercase tracking-wider transition-colors hover:text-primary",
-                activeSection === link.id ? 'text-primary' : 'text-muted-foreground'
+                "text-sm font-medium uppercase tracking-wider transition-all duration-300 hover:text-primary hover:scale-110",
+                activeSection === link.id ? 'text-primary scale-110' : 'text-muted-foreground'
               )}
             >
               {link.name}

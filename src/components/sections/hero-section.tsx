@@ -54,10 +54,10 @@ const HeroSection: React.FC<HeroSectionProps> = ({
                   {variant.description}
                 </p>
                 <div className="mt-8 flex gap-4">
-                  <Button size="lg" variant="outline" className="rounded-full bg-transparent border-2 border-foreground text-foreground hover:bg-foreground hover:text-background">
+                  <Button size="lg" variant="outline" className="rounded-full bg-transparent border-2 border-foreground text-foreground transition-all duration-300 hover:bg-foreground hover:text-background hover:scale-105">
                     Explore Flavor
                   </Button>
-                  <Button size="lg" className="rounded-full bg-primary text-primary-foreground">
+                  <Button size="lg" className="rounded-full bg-primary text-primary-foreground transition-all duration-300 hover:scale-105 hover:brightness-110">
                     Add to Cart
                   </Button>
                 </div>
@@ -74,7 +74,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
                     key={social.name}
                     href={social.href}
                     aria-label={social.name}
-                    className="text-foreground/60 hover:text-primary transition-colors"
+                    className="text-foreground/60 hover:text-primary transition-all duration-300 hover:scale-125"
                 >
                     {social.icon}
                 </a>
