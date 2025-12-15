@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-can-1",
+      "description": "A can of grape soda on a vibrant background.",
+      "imageUrl": "https://images.unsplash.com/photo-1713774786475-95a1e13b5572?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmFwZSUyMHNvZGElMjBjYW58ZW58MHx8fHwxNzY1NzIxODc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grape soda can"
+    },
+    {
+      "id": "product-lifestyle-1",
+      "description": "A person enjoying a refreshing drink outdoors.",
+      "imageUrl": "https://images.unsplash.com/photo-1561150547-f70dea3fa4f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBkcmlua3xlbnwwfHx8fDE3NjU4MTIzNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person drink"
+    }
+  ]
 }
