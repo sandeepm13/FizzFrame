@@ -1,6 +1,7 @@
 import React from 'react';
 import { Star } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import AnimatedSection from '@/components/animated-section';
 
 const reviews = [
   {
@@ -30,7 +31,7 @@ const StarRating = ({ rating }: { rating: number }) => (
 
 const ReviewsSection: React.FC = () => {
   return (
-    <section id="reviews" className="py-24 bg-black">
+    <AnimatedSection id="reviews" className="py-24 bg-black">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
             <h2 className="font-headline text-4xl md:text-5xl font-bold uppercase tracking-tight">
@@ -51,7 +52,7 @@ const ReviewsSection: React.FC = () => {
           ))}
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 };
 

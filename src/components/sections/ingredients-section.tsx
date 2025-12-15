@@ -2,6 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import { CheckCircle } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import AnimatedSection from '@/components/animated-section';
 
 const benefits = [
   'Low Sugar, High Flavor',
@@ -16,7 +17,7 @@ const IngredientsSection: React.FC = () => {
   const image = PlaceHolderImages.find(p => p.id === 'product-can-1');
 
   return (
-    <section id="ingredients" className="py-24 bg-black">
+    <AnimatedSection id="ingredients" className="py-24 bg-black">
       <div className="container mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
         <div className="flex justify-center">
           {image && (
@@ -49,7 +50,7 @@ const IngredientsSection: React.FC = () => {
           </div>
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 };
 

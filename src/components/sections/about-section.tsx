@@ -1,12 +1,13 @@
 import React from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import AnimatedSection from '@/components/animated-section';
 
 const AboutSection: React.FC = () => {
   const image = PlaceHolderImages.find(p => p.id === "product-lifestyle-1");
 
   return (
-    <section id="product" className="py-24 bg-background">
+    <AnimatedSection id="product" className="py-24 bg-background">
       <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
         <div className="space-y-6 text-center md:text-left">
           <h2 className="font-headline text-4xl md:text-5xl font-bold uppercase tracking-tight">
@@ -33,7 +34,7 @@ const AboutSection: React.FC = () => {
           )}
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 };
 

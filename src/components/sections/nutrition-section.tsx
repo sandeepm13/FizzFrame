@@ -1,6 +1,7 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
+import AnimatedSection from '@/components/animated-section';
 
 const NutritionFact = ({ label, value, indent = false, bold = false }: { label: string; value: string; indent?: boolean; bold?: boolean }) => (
   <div className={`flex justify-between ${indent ? 'pl-4' : ''} ${bold ? 'font-bold' : ''}`}>
@@ -11,7 +12,7 @@ const NutritionFact = ({ label, value, indent = false, bold = false }: { label: 
 
 const NutritionSection: React.FC = () => {
   return (
-    <section id="nutrition" className="py-24 bg-background">
+    <AnimatedSection id="nutrition" className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
             <h2 className="font-headline text-4xl md:text-5xl font-bold uppercase tracking-tight">
@@ -60,7 +61,7 @@ const NutritionSection: React.FC = () => {
           </Card>
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 };
 

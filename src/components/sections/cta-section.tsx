@@ -1,10 +1,11 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import AnimatedSection from '@/components/animated-section';
 
 const CtaSection: React.FC = () => {
   return (
-    <section id="contact" className="py-24 bg-black">
+    <AnimatedSection id="contact" className="py-24 bg-black">
       <div className="container mx-auto px-4 text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-headline text-4xl md:text-5xl font-bold uppercase tracking-tight text-foreground">
@@ -23,7 +24,7 @@ const CtaSection: React.FC = () => {
           </div>
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 };
 

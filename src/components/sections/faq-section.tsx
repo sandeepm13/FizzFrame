@@ -5,6 +5,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
+import AnimatedSection from '@/components/animated-section';
 
 const faqItems = [
   {
@@ -31,7 +32,7 @@ const faqItems = [
 
 const FaqSection: React.FC = () => {
   return (
-    <section id="faq" className="py-24 bg-background">
+    <AnimatedSection id="faq" className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
@@ -51,7 +52,7 @@ const FaqSection: React.FC = () => {
           </Accordion>
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 };
 
