@@ -9,7 +9,7 @@ const AboutSection: React.FC = () => {
   return (
     <AnimatedSection id="product" className="py-24 bg-background">
       <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-        <div className="space-y-6 text-center md:text-left">
+        <AnimatedSection stagger className="space-y-6 text-center md:text-left">
           <h2 className="font-headline text-4xl md:text-5xl font-bold uppercase tracking-tight">
             Inspired by Classics, <br />
             Reimagined for Today.
@@ -20,7 +20,7 @@ const AboutSection: React.FC = () => {
           <p className="text-muted-foreground">
             We've stripped out the artificial ingredients and mountains of sugar, replacing them with plant-powered goodness, prebiotics for gut health, and just a touch of natural sweetness. The result is a functional soda that's bursting with flavor and benefits. It's the perfect blend of past and present, crafted for a healthier, happier you.
           </p>
-        </div>
+        </AnimatedSection>
         <div>
           {image && (
              <Image

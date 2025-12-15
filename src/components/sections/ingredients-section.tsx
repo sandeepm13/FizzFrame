@@ -31,7 +31,7 @@ const IngredientsSection: React.FC = () => {
             />
           )}
         </div>
-        <div className="space-y-8">
+        <AnimatedSection stagger className="space-y-8">
           <div className="space-y-4 text-center md:text-left">
             <h2 className="font-headline text-4xl md:text-5xl font-bold uppercase tracking-tight">
               Only the Good Stuff
@@ -48,7 +48,7 @@ const IngredientsSection: React.FC = () => {
               </div>
             ))}
           </div>
-        </div>
+        </AnimatedSection>
       </div>
     </AnimatedSection>
   );
