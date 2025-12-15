@@ -17,15 +17,14 @@ const AnimatedSection: React.FC<AnimatedSectionProps> = ({ children, className, 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          observer.unobserve(entry.target);
-        }
+        // Set visibility based on whether the element is intersecting
+        setIsVisible(entry.isIntersecting);
       },
       {
         root: null,
         rootMargin: '0px',
-        threshold: 0.2,
+        // Trigger when 10% of the element is visible
+        threshold: 0.1, 
       }
     );
 
@@ -46,7 +45,7 @@ const AnimatedSection: React.FC<AnimatedSectionProps> = ({ children, className, 
       id={id}
       ref={sectionRef}
       className={cn(
-        'transition-opacity duration-1000 ease-in-out',
+        'transition-opacity duration-700 ease-in-out',
         isVisible ? 'opacity-100' : 'opacity-0',
         className
       )}
@@ -54,8 +53,8 @@ const AnimatedSection: React.FC<AnimatedSectionProps> = ({ children, className, 
       {Children.map(children, (child, index) => (
         <div
           className={cn(
-            'transition-all duration-1000 ease-in-out',
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+            'transition-all duration-700 ease-in-out',
+            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'
           )}
           style={{ transitionDelay: stagger ? `${index * 150}ms` : '0ms' }}
         >
