@@ -6,6 +6,7 @@ import { drinkVariants, type DrinkVariant } from '@/lib/drink-variants';
 import Preloader from '@/components/preloader';
 import Header from '@/components/header';
 import HeroSection from '@/components/sections/hero-section';
+import BrandLogosSection from '@/components/sections/brand-logos-section';
 import AboutSection from '@/components/sections/about-section';
 import IngredientsSection from '@/components/sections/ingredients-section';
 import NutritionSection from '@/components/sections/nutrition-section';
@@ -114,6 +115,7 @@ export default function Home() {
           imageSequence={imageSequence}
           isChanging={isVariantChanging}
         />
+        <BrandLogosSection />
         <AboutSection />
         <IngredientsSection />
         <NutritionSection />
